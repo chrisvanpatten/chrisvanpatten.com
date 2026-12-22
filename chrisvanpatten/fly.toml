@@ -7,7 +7,7 @@ app = 'chrisvanpatten'
 primary_region = 'ord'
 
 [build]
-  image = 'ghost:6-alpine'
+  image = 'ghost:6.85.0-alpine'
 
 [http_service]
   internal_port = 2368
