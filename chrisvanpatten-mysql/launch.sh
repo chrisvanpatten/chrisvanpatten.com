@@ -2,7 +2,7 @@
 
 flyctl launch \
 	--name "chrisvanpatten-mysql" \
-	--image=mysql:8 \
+	--image=mysql:8.4 \
 	--vm-memory 512 \
 	--region ord \
 	--no-deploy \

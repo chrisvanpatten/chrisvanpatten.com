@@ -7,7 +7,7 @@ app = 'chrisvanpatten-mysql'
 primary_region = 'ord'
 
 [build]
-  image = 'mysql:8'
+  image = 'mysql:8.4'
 
 [env]
   MYSQL_DATABASE = 'ghost'
